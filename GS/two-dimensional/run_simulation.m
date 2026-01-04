@@ -9,7 +9,7 @@ run('modified_params.m');
 seed = 20251229;
 rng(seed, 'twister'); 
 
-sample_sizes = [200]; 
+sample_sizes = [50 100 150 200]; 
 
 num_replications = 20;
 
